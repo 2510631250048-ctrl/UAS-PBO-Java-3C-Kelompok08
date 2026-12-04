@@ -43,24 +43,6 @@ Gunakan akun berikut untuk masuk ke aplikasi:
 | Username | `Lia` |
 | Password | `123` |
 
-## Struktur Repositori
-
-```text
-PetCare/
-├── README.md
-├── src/
-│   └── (source code Java beserta struktur package)
-├── database/
-│   └── petcare.sql
-├── docs/
-│   ├── Laporan_Akhir.pdf
-│   └── Class_Diagram.png
-└── release/
-    ├── PetCare.jar
-    └── lib/
-        └── mysql-connector-j-26.10.0.jar
-```
-
 ## Cara Menjalankan Aplikasi
 
 ### 1. Persiapan Database
