@@ -1,4 +1,4 @@
-# PetCare — Sistem Informasi Pet Care & Pet Hotel
+# Pet Care & Pet Hotel
 
 ## Identitas Kelompok
 
@@ -39,7 +39,7 @@ PetCare adalah aplikasi desktop berbasis Java Swing untuk membantu admin tempat 
 
 Ikuti urutan berikut dari Langkah 1 sampai 5.
 
-### Langkah 1 — Pastikan Java terpasang
+### Langkah 1: Pastikan Java terpasang
 
 1. Buka **Command Prompt** (tekan tombol Windows, ketik `cmd`, Enter).
 2. Ketik perintah berikut lalu tekan Enter:
@@ -48,13 +48,13 @@ Ikuti urutan berikut dari Langkah 1 sampai 5.
    ```
 3. Hasil yang benar: muncul tulisan versi Java (misalnya `java version "25.0.2"`). Jika muncul `'java' is not recognized`, pasang JDK terlebih dahulu.
 
-### Langkah 2 — Jalankan database (XAMPP)
+### Langkah 2: Jalankan database (XAMPP)
 
 1. Buka **XAMPP Control Panel**.
 2. Klik **Start** pada baris **MySQL**, dan tunggu sampai berwarna **hijau**.
 3. Klik **Start** pada baris **Apache** (dibutuhkan agar phpMyAdmin dapat dibuka).
 
-### Langkah 3 — Buat database dan import data awal
+### Langkah 3: Buat database dan import data awal
 
 1. Buka browser, ketik alamat berikut (lengkap dengan `http://`):
    ```
@@ -70,7 +70,7 @@ Ikuti urutan berikut dari Langkah 1 sampai 5.
 
 > Database harus dipilih (Langkah 3 butir 4) sebelum import. Jika tidak, akan muncul error `#1046 - No database selected`.
 
-### Langkah 4 — Jalankan aplikasi
+### Langkah 4: Jalankan aplikasi
 
 1. Buka folder **`release`** di File Explorer. Di dalamnya harus terlihat `PetCare.jar` dan folder `lib`.
 2. Klik pada address bar File Explorer (bagian atas yang menampilkan lokasi folder), ketik `cmd`, lalu tekan Enter. Command Prompt akan terbuka tepat di folder tersebut.
@@ -82,7 +82,7 @@ Ikuti urutan berikut dari Langkah 1 sampai 5.
 
 > Folder `lib` harus tetap berada di samping `PetCare.jar`, karena driver database dibaca dari folder tersebut.
 
-### Langkah 5 — Login
+### Langkah 5: Login
 
 Gunakan akun admin dari data awal:
 
